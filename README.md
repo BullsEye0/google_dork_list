@@ -9,7 +9,7 @@ In this articles I made you can read all about Google Dorks:
 
 ****
 
-![Screenshot](banner_dork1.png)
+![Screenshot](images/banner_dork1.png)
 
 ****
 
@@ -23,7 +23,7 @@ cd google_dork_list
 
 2. **View the dork list:**
 ```bash
-cat google_dork_list.txt
+cat google_Dorks.txt
 ```
 
 ****
@@ -38,20 +38,31 @@ cat google_dork_list.txt
 
 ****
 
-# Contact with the coder
+## The book
+
+Google Dork List is by Jolanda de Koff, the author of The Hacking Book: Think Like a Hacker. An Eye-Opening, Hands-On Guide to Ethical Hacking and Penetration Testing.
+
+<a href="https://link.amazon/B0eAVADTC"><img src="images/the-hacking-book.jpg" alt="The Hacking Book by Jolanda de Koff" width="260"></a>
+
+Get the book on Amazon: [link.amazon/B0eAVADTC](https://link.amazon/B0eAVADTC)
+(Paid Link)
+
+***
+
+# Contact the coder
 Social Networks - Connect
 
 * Website [HackingPassion.com](https://hackingpassion.com)
-
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
 
 * [linkedin](https://www.linkedin.com/in/jolandadekoff/)
 
 * [Youtube](https://www.youtube.com/@HackingPassion)
 
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
+* [Facebook Page](https://www.facebook.com/ethical.hack.group/)
 
 * [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
+
+* Email: [info@hackingpassion.com](mailto:info@hackingpassion.com)
 
 
 ***
@@ -81,8 +92,4 @@ HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
 I have developed google_dork_list because I am passionate about this. 
 Donations are one of the many ways to support what I do.
 
-[Donate](https://hackingpassion.com/donate/)
-
-BAT: Use [Brave](https://brave.com/bul891) and donate on any of my web pages/profiles
-
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=R96YN2PUS8V8W)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/paypalme/hackingpassion)
